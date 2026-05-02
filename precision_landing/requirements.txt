@@ -1,0 +1,6 @@
+flask
+numpy
+opencv-python
+opencv-contrib-python
+ultralytics
+pymavlink>=2.4

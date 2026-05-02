@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+drone-landing-env/
+uv.lock
+
+# Calibration artefacts (generated at runtime)
+precision_landing/calibration/mono/images/
+precision_landing/calibration/stereo/images/
+
+# Model weights (large binaries — download separately)
+# drone_tracking/models/    # uncomment to exclude weights from git
+
+# Generated outputs
+precision_landing/src/depth_map/
+precision_landing/src/disparity/
+*.log
+
+# Media
+*.mp4
+*.MOV
+*.mov
+*.avi
+
+# macOS
+.DS_Store
+
+# IDE
+*.code-workspace
+.idea/
+.vscode/
+.claude
+CLAUDE*
+ai_docs
+.mcp.*

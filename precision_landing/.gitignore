@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+drone-landing-env/
+uv.lock
+
+# Calibration artefacts (generated)
+calibration_images*/
+calibration/
+
+# Model weights
+models/
+
+# Generated outputs
+src/depth_map/
+src/disparity/
+*.log
+
+# Media
+*.mp4
+*.MOV
+*.mov
+*.avi
+
+# macOS
+.DS_Store
+
+# IDE / project files
+*.code-workspace
+.claude
+CLAUDE*
+ai_docs
+.mcp.*
+data/

@@ -1,0 +1,17 @@
+[project]
+name = "simple-landing"
+version = "0.1.0"
+description = "Ground-based vision system for autonomous drone precision landing using MAVLink"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "Flask>=2.0",
+    "opencv-python>=4.5",
+    "numpy>=1.20",
+    # "picamera2; platform_machine == 'armv7l' or platform_machine == 'aarch64'",
+    "pymavlink>=2.4",
+    "pudb",
+    "requests>=2.32.4",
+    "ultralytics>=8.3.156",
+    "picamera2>=0.3.27",
+]
